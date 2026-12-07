@@ -1,0 +1,1 @@
+{"dependencies":{"https-proxy-agent":"^7.0.6","msedge-tts":"^2.1.1"},"description":"Fanoos e Ilm voice bridge — Edge TTS over plain HTTPS for the app's three read-aloud voices.","engines":{"node":">=18"},"name":"fanoos-voice-bridge","private":true,"scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
